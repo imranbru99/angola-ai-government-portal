@@ -1,0 +1,1630 @@
+{
+  "name": "Angola",
+  "slug": "angola",
+  "iso2": "AO",
+  "accent": "#C8102E",
+  "capital": "Luanda",
+  "officialName": "Republic of Angola",
+  "tagline": "Luanda desks for the Lourenço presidency, from the bilhete de identidade to Sonangol's ministry",
+  "population": "~36 million (2024 census order of magnitude)",
+  "departmentsOnline": 24,
+  "languages": [
+    "Portuguese"
+  ],
+  "heroVariant": "split",
+  "valueProps": [
+    "Twenty-one provinces, including Cuando, Icolo e Bengo, and Moxico Leste from the 2024 law",
+    "Mineral Resources and Petroleum is its own minister, beside finance",
+    "The bilhete de identidade and the tax administration are the papers residents carry"
+  ],
+  "priorityServices": [
+    "ministry-of-health",
+    "ministry-of-education",
+    "ministry-of-finance",
+    "ministry-of-mineral-resources-and-petroleum",
+    "ministry-of-interior",
+    "ministry-of-justice-and-human-rights"
+  ],
+  "nationalFocus": "Lourenço government services in Luanda: the bilhete de identidade, tax, health, and the petroleum ministry across 21 provinces.",
+  "geo": {
+    "levels": [
+      "Province",
+      "Municipality",
+      "Commune"
+    ],
+    "regions": [
+      {
+        "name": "Bengo",
+        "districts": [
+          {
+            "name": "Caxito",
+            "areas": [
+              "Caxito sede",
+              "Dande"
+            ]
+          },
+          {
+            "name": "Dande",
+            "areas": [
+              "Dande sede",
+              "Caxito"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Benguela",
+        "districts": [
+          {
+            "name": "Benguela",
+            "areas": [
+              "Benguela sede",
+              "Lobito"
+            ]
+          },
+          {
+            "name": "Lobito",
+            "areas": [
+              "Lobito sede",
+              "Benguela"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Bié",
+        "districts": [
+          {
+            "name": "Cuíto",
+            "areas": [
+              "Cuíto sede",
+              "Andulo"
+            ]
+          },
+          {
+            "name": "Andulo",
+            "areas": [
+              "Andulo sede",
+              "Cuíto"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Cabinda",
+        "districts": [
+          {
+            "name": "Cabinda",
+            "areas": [
+              "Cabinda sede",
+              "Cacongo"
+            ]
+          },
+          {
+            "name": "Cacongo",
+            "areas": [
+              "Cacongo sede",
+              "Cabinda"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Cuando",
+        "districts": [
+          {
+            "name": "Mavinga",
+            "areas": [
+              "Mavinga sede",
+              "Rivungo"
+            ]
+          },
+          {
+            "name": "Rivungo",
+            "areas": [
+              "Rivungo sede",
+              "Mavinga"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Cuanza Norte",
+        "districts": [
+          {
+            "name": "N'dalatando",
+            "areas": [
+              "N'dalatando sede",
+              "Cambambe"
+            ]
+          },
+          {
+            "name": "Cambambe",
+            "areas": [
+              "Cambambe sede",
+              "N'dalatando"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Cuanza Sul",
+        "districts": [
+          {
+            "name": "Sumbe",
+            "areas": [
+              "Sumbe sede",
+              "Porto Amboim"
+            ]
+          },
+          {
+            "name": "Porto Amboim",
+            "areas": [
+              "Porto Amboim sede",
+              "Sumbe"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Cubango",
+        "districts": [
+          {
+            "name": "Menongue",
+            "areas": [
+              "Menongue sede",
+              "Cuchi"
+            ]
+          },
+          {
+            "name": "Cuchi",
+            "areas": [
+              "Cuchi sede",
+              "Menongue"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Cunene",
+        "districts": [
+          {
+            "name": "Ondjiva",
+            "areas": [
+              "Ondjiva sede",
+              "Cahama"
+            ]
+          },
+          {
+            "name": "Cahama",
+            "areas": [
+              "Cahama sede",
+              "Ondjiva"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Huambo",
+        "districts": [
+          {
+            "name": "Huambo",
+            "areas": [
+              "Huambo sede",
+              "Caála"
+            ]
+          },
+          {
+            "name": "Caála",
+            "areas": [
+              "Caála sede",
+              "Huambo"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Huíla",
+        "districts": [
+          {
+            "name": "Lubango",
+            "areas": [
+              "Lubango sede",
+              "Matala"
+            ]
+          },
+          {
+            "name": "Matala",
+            "areas": [
+              "Matala sede",
+              "Lubango"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Icolo e Bengo",
+        "districts": [
+          {
+            "name": "Catete",
+            "areas": [
+              "Catete sede",
+              "Sequele"
+            ]
+          },
+          {
+            "name": "Sequele",
+            "areas": [
+              "Sequele sede",
+              "Catete"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Luanda",
+        "districts": [
+          {
+            "name": "Luanda",
+            "areas": [
+              "Luanda sede",
+              "Talatona"
+            ]
+          },
+          {
+            "name": "Talatona",
+            "areas": [
+              "Talatona sede",
+              "Luanda"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Lunda Norte",
+        "districts": [
+          {
+            "name": "Dundo",
+            "areas": [
+              "Dundo sede",
+              "Chitato"
+            ]
+          },
+          {
+            "name": "Chitato",
+            "areas": [
+              "Chitato sede",
+              "Dundo"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Lunda Sul",
+        "districts": [
+          {
+            "name": "Saurimo",
+            "areas": [
+              "Saurimo sede",
+              "Muconda"
+            ]
+          },
+          {
+            "name": "Muconda",
+            "areas": [
+              "Muconda sede",
+              "Saurimo"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Malanje",
+        "districts": [
+          {
+            "name": "Malanje",
+            "areas": [
+              "Malanje sede",
+              "Cacuso"
+            ]
+          },
+          {
+            "name": "Cacuso",
+            "areas": [
+              "Cacuso sede",
+              "Malanje"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Moxico",
+        "districts": [
+          {
+            "name": "Luena",
+            "areas": [
+              "Luena sede",
+              "Léua"
+            ]
+          },
+          {
+            "name": "Léua",
+            "areas": [
+              "Léua sede",
+              "Luena"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Moxico Leste",
+        "districts": [
+          {
+            "name": "Cazombo",
+            "areas": [
+              "Cazombo sede",
+              "Luau"
+            ]
+          },
+          {
+            "name": "Luau",
+            "areas": [
+              "Luau sede",
+              "Cazombo"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Namibe",
+        "districts": [
+          {
+            "name": "Moçâmedes",
+            "areas": [
+              "Moçâmedes sede",
+              "Tômbua"
+            ]
+          },
+          {
+            "name": "Tômbua",
+            "areas": [
+              "Tômbua sede",
+              "Moçâmedes"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Uíge",
+        "districts": [
+          {
+            "name": "Uíge",
+            "areas": [
+              "Uíge sede",
+              "Negage"
+            ]
+          },
+          {
+            "name": "Negage",
+            "areas": [
+              "Negage sede",
+              "Uíge"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Zaire",
+        "districts": [
+          {
+            "name": "M'banza-Kongo",
+            "areas": [
+              "M'banza-Kongo sede",
+              "Soyo"
+            ]
+          },
+          {
+            "name": "Soyo",
+            "areas": [
+              "Soyo sede",
+              "M'banza-Kongo"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Presidential republic. The president is head of state and head of government, elected with a vice-president, and appoints the ministers.",
+  "executive": "Verified 2 December 2026: President João Lourenço is head of state and government. The Cabinet of Angola page lists Vice-President Esperança Francisco da Costa. Ministry titles below are the standing portfolios on that cabinet list, including mineral resources and petroleum.",
+  "repoDescription": "Angola portal for President João Lourenço's cabinet in Luanda: bilhete de identidade, the petroleum ministry, and the 21 provinces created through 2024. By Imran Ahmed.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Cabinet_of_Angola",
+    "https://en.wikipedia.org/wiki/Provinces_of_Angola"
+  ],
+  "ministries": [
+    {
+      "slug": "ministry-of-health",
+      "name": "Ministry of Health",
+      "description": "The Ministry of Health in Luanda runs the national health service and provincial hospitals. Sílvia Lutucuta is the minister named on the cabinet list.",
+      "icon": "HeartPulse",
+      "accent": "#0F766E",
+      "services": [
+        {
+          "name": "National health card",
+          "description": "National health card is filed with Ministry of Health. The Ministry of Health in Luanda runs the national health service and provincial hospitals. Sílvia Lutucuta is the minister named on the cabinet list."
+        },
+        {
+          "name": "Provincial hospital referral",
+          "description": "Provincial hospital referral is filed with Ministry of Health. The Ministry of Health in Luanda runs the national health service and provincial hospitals. Sílvia Lutucuta is the minister named on the cabinet list."
+        },
+        {
+          "name": "Vaccination booklet duplicate",
+          "description": "Vaccination booklet duplicate is filed with Ministry of Health. The Ministry of Health in Luanda runs the national health service and provincial hospitals. Sílvia Lutucuta is the minister named on the cabinet list."
+        }
+      ],
+      "commonIssues": [
+        "The bilhete de identidade spelling does not match the National health card file, so Ministry of Health sends the applicant back.",
+        "Provincial hospital referral slots in Luanda fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Vaccination booklet duplicate was issued without the stamp Ministry of Health requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original bilhete de identidade. Ministry of Health will not open a National health card file from a phone photo alone.",
+        "Keep the stamped receipt for Provincial hospital referral with the bilhete de identidade until Ministry of Health marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File National health card",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for National health card",
+              "body": "The Ministry of Health in Luanda runs the national health service and provincial hospitals. Sílvia Lutucuta is the minister named on the cabinet list. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the bilhete de identidade to the form",
+              "body": "The name and number on the bilhete de identidade must match the National health card form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the National health card receipt before you leave Luanda. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "ministry-of-education",
+      "name": "Ministry of Education",
+      "description": "The Ministry of Education runs public primary and secondary schools. Higher education, science, and innovation are a different minister.",
+      "icon": "GraduationCap",
+      "accent": "#1D4ED8",
+      "services": [
+        {
+          "name": "School enrolment",
+          "description": "School enrolment is filed with Ministry of Education. The Ministry of Education runs public primary and secondary schools. Higher education, science, and innovation are a different minister."
+        },
+        {
+          "name": "Exam certificate",
+          "description": "Exam certificate is filed with Ministry of Education. The Ministry of Education runs public primary and secondary schools. Higher education, science, and innovation are a different minister."
+        },
+        {
+          "name": "Teacher placement note",
+          "description": "Teacher placement note is filed with Ministry of Education. The Ministry of Education runs public primary and secondary schools. Higher education, science, and innovation are a different minister."
+        }
+      ],
+      "commonIssues": [
+        "The bilhete de identidade spelling does not match the School enrolment file, so Ministry of Education sends the applicant back.",
+        "Exam certificate slots in Luanda fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Teacher placement note was issued without the stamp Ministry of Education requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original bilhete de identidade. Ministry of Education will not open a School enrolment file from a phone photo alone.",
+        "Keep the stamped receipt for Exam certificate with the bilhete de identidade until Ministry of Education marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File School enrolment",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for School enrolment",
+              "body": "The Ministry of Education runs public primary and secondary schools. Higher education, science, and innovation are a different minister. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the bilhete de identidade to the form",
+              "body": "The name and number on the bilhete de identidade must match the School enrolment form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the School enrolment receipt before you leave Luanda. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "ministry-of-finance",
+      "name": "Ministry of Finance",
+      "description": "Finance and the Administração Geral Tributária collect tax. Vera Daves de Sousa is the finance minister named on the cabinet list.",
+      "icon": "Banknote",
+      "accent": "#B45309",
+      "services": [
+        {
+          "name": "AGT tax number",
+          "description": "AGT tax number is filed with Ministry of Finance. Finance and the Administração Geral Tributária collect tax. Vera Daves de Sousa is the finance minister named on the cabinet list."
+        },
+        {
+          "name": "Customs declaration",
+          "description": "Customs declaration is filed with Ministry of Finance. Finance and the Administração Geral Tributária collect tax. Vera Daves de Sousa is the finance minister named on the cabinet list."
+        },
+        {
+          "name": "Tax clearance",
+          "description": "Tax clearance is filed with Ministry of Finance. Finance and the Administração Geral Tributária collect tax. Vera Daves de Sousa is the finance minister named on the cabinet list."
+        }
+      ],
+      "commonIssues": [
+        "The bilhete de identidade spelling does not match the AGT tax number file, so Ministry of Finance sends the applicant back.",
+        "Customs declaration slots in Luanda fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Tax clearance was issued without the stamp Ministry of Finance requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original bilhete de identidade. Ministry of Finance will not open a AGT tax number file from a phone photo alone.",
+        "Keep the stamped receipt for Customs declaration with the bilhete de identidade until Ministry of Finance marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File AGT tax number",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for AGT tax number",
+              "body": "Finance and the Administração Geral Tributária collect tax. Vera Daves de Sousa is the finance minister named on the cabinet list. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the bilhete de identidade to the form",
+              "body": "The name and number on the bilhete de identidade must match the AGT tax number form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the AGT tax number receipt before you leave Luanda. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-mineral-resources-and-petroleum",
+      "name": "Ministry of Mineral Resources and Petroleum",
+      "description": "This ministry licenses petroleum and minerals. Diamantino Pedro Azevedo is the minister named on the cabinet list. It is not folded into finance.",
+      "icon": "Mountain",
+      "accent": "#44403C",
+      "services": [
+        {
+          "name": "Petroleum concession query",
+          "description": "Petroleum concession query is filed with Ministry of Mineral Resources and Petroleum. This ministry licenses petroleum and minerals. Diamantino Pedro Azevedo is the minister named on the cabinet list. It is not folded into finance."
+        },
+        {
+          "name": "Mineral licence",
+          "description": "Mineral licence is filed with Ministry of Mineral Resources and Petroleum. This ministry licenses petroleum and minerals. Diamantino Pedro Azevedo is the minister named on the cabinet list. It is not folded into finance."
+        },
+        {
+          "name": "Sonangol document request",
+          "description": "Sonangol document request is filed with Ministry of Mineral Resources and Petroleum. This ministry licenses petroleum and minerals. Diamantino Pedro Azevedo is the minister named on the cabinet list. It is not folded into finance."
+        }
+      ],
+      "commonIssues": [
+        "The bilhete de identidade spelling does not match the Petroleum concession query file, so Ministry of Mineral Resources and Petroleum sends the applicant back.",
+        "Mineral licence slots in Luanda fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Sonangol document request was issued without the stamp Ministry of Mineral Resources and Petroleum requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original bilhete de identidade. Ministry of Mineral Resources and Petroleum will not open a Petroleum concession query file from a phone photo alone.",
+        "Keep the stamped receipt for Mineral licence with the bilhete de identidade until Ministry of Mineral Resources and Petroleum marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Petroleum concession query",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Petroleum concession query",
+              "body": "This ministry licenses petroleum and minerals. Diamantino Pedro Azevedo is the minister named on the cabinet list. It is not folded into finance. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the bilhete de identidade to the form",
+              "body": "The name and number on the bilhete de identidade must match the Petroleum concession query form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Petroleum concession query receipt before you leave Luanda. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-interior",
+      "name": "Ministry of Interior",
+      "description": "Interior issues the bilhete de identidade and supervises provincial administration alongside the territory-administration minister.",
+      "icon": "Shield",
+      "accent": "#7F1D1D",
+      "services": [
+        {
+          "name": "Bilhete de identidade",
+          "description": "Bilhete de identidade is filed with Ministry of Interior. Interior issues the bilhete de identidade and supervises provincial administration alongside the territory-administration minister."
+        },
+        {
+          "name": "Residence certificate",
+          "description": "Residence certificate is filed with Ministry of Interior. Interior issues the bilhete de identidade and supervises provincial administration alongside the territory-administration minister."
+        },
+        {
+          "name": "Police certificate",
+          "description": "Police certificate is filed with Ministry of Interior. Interior issues the bilhete de identidade and supervises provincial administration alongside the territory-administration minister."
+        }
+      ],
+      "commonIssues": [
+        "The bilhete de identidade spelling does not match the Bilhete de identidade file, so Ministry of Interior sends the applicant back.",
+        "Residence certificate slots in Luanda fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Police certificate was issued without the stamp Ministry of Interior requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original bilhete de identidade. Ministry of Interior will not open a Bilhete de identidade file from a phone photo alone.",
+        "Keep the stamped receipt for Residence certificate with the bilhete de identidade until Ministry of Interior marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Bilhete de identidade",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Bilhete de identidade",
+              "body": "Interior issues the bilhete de identidade and supervises provincial administration alongside the territory-administration minister. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the bilhete de identidade to the form",
+              "body": "The name and number on the bilhete de identidade must match the Bilhete de identidade form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Bilhete de identidade receipt before you leave Luanda. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-justice-and-human-rights",
+      "name": "Ministry of Justice and Human Rights",
+      "description": "Justice and human rights legalise documents and issue criminal-record certificates.",
+      "icon": "Scale",
+      "accent": "#334155",
+      "services": [
+        {
+          "name": "Criminal record certificate",
+          "description": "Criminal record certificate is filed with Ministry of Justice and Human Rights. Justice and human rights legalise documents and issue criminal-record certificates."
+        },
+        {
+          "name": "Document legalisation",
+          "description": "Document legalisation is filed with Ministry of Justice and Human Rights. Justice and human rights legalise documents and issue criminal-record certificates."
+        },
+        {
+          "name": "Notary extract",
+          "description": "Notary extract is filed with Ministry of Justice and Human Rights. Justice and human rights legalise documents and issue criminal-record certificates."
+        }
+      ],
+      "commonIssues": [
+        "The bilhete de identidade spelling does not match the Criminal record certificate file, so Ministry of Justice and Human Rights sends the applicant back.",
+        "Document legalisation slots in Luanda fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Notary extract was issued without the stamp Ministry of Justice and Human Rights requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original bilhete de identidade. Ministry of Justice and Human Rights will not open a Criminal record certificate file from a phone photo alone.",
+        "Keep the stamped receipt for Document legalisation with the bilhete de identidade until Ministry of Justice and Human Rights marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Criminal record certificate",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Criminal record certificate",
+              "body": "Justice and human rights legalise documents and issue criminal-record certificates. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the bilhete de identidade to the form",
+              "body": "The name and number on the bilhete de identidade must match the Criminal record certificate form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Criminal record certificate receipt before you leave Luanda. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-external-relations",
+      "name": "Ministry of External Relations",
+      "description": "External relations, under Tete António on the cabinet list, issues passports and consular acts.",
+      "icon": "Globe",
+      "accent": "#1E3A8A",
+      "services": [
+        {
+          "name": "Passport file",
+          "description": "Passport file is filed with Ministry of External Relations. External relations, under Tete António on the cabinet list, issues passports and consular acts."
+        },
+        {
+          "name": "Consular registration",
+          "description": "Consular registration is filed with Ministry of External Relations. External relations, under Tete António on the cabinet list, issues passports and consular acts."
+        },
+        {
+          "name": "Visa-related attestation",
+          "description": "Visa-related attestation is filed with Ministry of External Relations. External relations, under Tete António on the cabinet list, issues passports and consular acts."
+        }
+      ],
+      "commonIssues": [
+        "The bilhete de identidade spelling does not match the Passport file file, so Ministry of External Relations sends the applicant back.",
+        "Consular registration slots in Luanda fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Visa-related attestation was issued without the stamp Ministry of External Relations requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original bilhete de identidade. Ministry of External Relations will not open a Passport file file from a phone photo alone.",
+        "Keep the stamped receipt for Consular registration with the bilhete de identidade until Ministry of External Relations marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Passport file",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Passport file",
+              "body": "External relations, under Tete António on the cabinet list, issues passports and consular acts. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the bilhete de identidade to the form",
+              "body": "The name and number on the bilhete de identidade must match the Passport file form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Passport file receipt before you leave Luanda. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-agriculture-and-forestry",
+      "name": "Ministry of Agriculture and Forestry",
+      "description": "Agriculture and forestry cover farms, forests, and veterinary papers outside the fisheries ministry.",
+      "icon": "Wheat",
+      "accent": "#3F6212",
+      "services": [
+        {
+          "name": "Farmer card",
+          "description": "Farmer card is filed with Ministry of Agriculture and Forestry. Agriculture and forestry cover farms, forests, and veterinary papers outside the fisheries ministry."
+        },
+        {
+          "name": "Forestry permit",
+          "description": "Forestry permit is filed with Ministry of Agriculture and Forestry. Agriculture and forestry cover farms, forests, and veterinary papers outside the fisheries ministry."
+        },
+        {
+          "name": "Veterinary movement paper",
+          "description": "Veterinary movement paper is filed with Ministry of Agriculture and Forestry. Agriculture and forestry cover farms, forests, and veterinary papers outside the fisheries ministry."
+        }
+      ],
+      "commonIssues": [
+        "The bilhete de identidade spelling does not match the Farmer card file, so Ministry of Agriculture and Forestry sends the applicant back.",
+        "Forestry permit slots in Luanda fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Veterinary movement paper was issued without the stamp Ministry of Agriculture and Forestry requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original bilhete de identidade. Ministry of Agriculture and Forestry will not open a Farmer card file from a phone photo alone.",
+        "Keep the stamped receipt for Forestry permit with the bilhete de identidade until Ministry of Agriculture and Forestry marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Farmer card",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Farmer card",
+              "body": "Agriculture and forestry cover farms, forests, and veterinary papers outside the fisheries ministry. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the bilhete de identidade to the form",
+              "body": "The name and number on the bilhete de identidade must match the Farmer card form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Farmer card receipt before you leave Luanda. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-fisheries-and-sea",
+      "name": "Ministry of Fisheries and Sea",
+      "description": "Fisheries and the sea are their own minister, covering licences for the coast from Namibe to Cabinda.",
+      "icon": "Fish",
+      "accent": "#0369A1",
+      "services": [
+        {
+          "name": "Artisanal fishing licence",
+          "description": "Artisanal fishing licence is filed with Ministry of Fisheries and Sea. Fisheries and the sea are their own minister, covering licences for the coast from Namibe to Cabinda."
+        },
+        {
+          "name": "Vessel registration",
+          "description": "Vessel registration is filed with Ministry of Fisheries and Sea. Fisheries and the sea are their own minister, covering licences for the coast from Namibe to Cabinda."
+        },
+        {
+          "name": "Fish export certificate",
+          "description": "Fish export certificate is filed with Ministry of Fisheries and Sea. Fisheries and the sea are their own minister, covering licences for the coast from Namibe to Cabinda."
+        }
+      ],
+      "commonIssues": [
+        "The bilhete de identidade spelling does not match the Artisanal fishing licence file, so Ministry of Fisheries and Sea sends the applicant back.",
+        "Vessel registration slots in Luanda fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Fish export certificate was issued without the stamp Ministry of Fisheries and Sea requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original bilhete de identidade. Ministry of Fisheries and Sea will not open a Artisanal fishing licence file from a phone photo alone.",
+        "Keep the stamped receipt for Vessel registration with the bilhete de identidade until Ministry of Fisheries and Sea marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Artisanal fishing licence",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Artisanal fishing licence",
+              "body": "Fisheries and the sea are their own minister, covering licences for the coast from Namibe to Cabinda. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the bilhete de identidade to the form",
+              "body": "The name and number on the bilhete de identidade must match the Artisanal fishing licence form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Artisanal fishing licence receipt before you leave Luanda. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-energy-and-water",
+      "name": "Ministry of Energy and Water",
+      "description": "Energy and water cover the public electricity and water companies' household contracts.",
+      "icon": "Zap",
+      "accent": "#A16207",
+      "services": [
+        {
+          "name": "Electricity contract",
+          "description": "Electricity contract is filed with Ministry of Energy and Water. Energy and water cover the public electricity and water companies' household contracts."
+        },
+        {
+          "name": "Water connection",
+          "description": "Water connection is filed with Ministry of Energy and Water. Energy and water cover the public electricity and water companies' household contracts."
+        },
+        {
+          "name": "Outage complaint docket",
+          "description": "Outage complaint docket is filed with Ministry of Energy and Water. Energy and water cover the public electricity and water companies' household contracts."
+        }
+      ],
+      "commonIssues": [
+        "The bilhete de identidade spelling does not match the Electricity contract file, so Ministry of Energy and Water sends the applicant back.",
+        "Water connection slots in Luanda fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Outage complaint docket was issued without the stamp Ministry of Energy and Water requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original bilhete de identidade. Ministry of Energy and Water will not open a Electricity contract file from a phone photo alone.",
+        "Keep the stamped receipt for Water connection with the bilhete de identidade until Ministry of Energy and Water marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Electricity contract",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Electricity contract",
+              "body": "Energy and water cover the public electricity and water companies' household contracts. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the bilhete de identidade to the form",
+              "body": "The name and number on the bilhete de identidade must match the Electricity contract form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Electricity contract receipt before you leave Luanda. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-public-works-urban-planning-and-housing",
+      "name": "Ministry of Public Works, Urban Planning and Housing",
+      "description": "Public works, urban planning, and housing handle roads, plans, and state housing lists.",
+      "icon": "Home",
+      "accent": "#92400E",
+      "services": [
+        {
+          "name": "State housing application",
+          "description": "State housing application is filed with Ministry of Public Works, Urban Planning and Housing. Public works, urban planning, and housing handle roads, plans, and state housing lists."
+        },
+        {
+          "name": "Building permit",
+          "description": "Building permit is filed with Ministry of Public Works, Urban Planning and Housing. Public works, urban planning, and housing handle roads, plans, and state housing lists."
+        },
+        {
+          "name": "Urban plan extract",
+          "description": "Urban plan extract is filed with Ministry of Public Works, Urban Planning and Housing. Public works, urban planning, and housing handle roads, plans, and state housing lists."
+        }
+      ],
+      "commonIssues": [
+        "The bilhete de identidade spelling does not match the State housing application file, so Ministry of Public Works, Urban Planning and Housing sends the applicant back.",
+        "Building permit slots in Luanda fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Urban plan extract was issued without the stamp Ministry of Public Works, Urban Planning and Housing requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original bilhete de identidade. Ministry of Public Works, Urban Planning and Housing will not open a State housing application file from a phone photo alone.",
+        "Keep the stamped receipt for Building permit with the bilhete de identidade until Ministry of Public Works, Urban Planning and Housing marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File State housing application",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for State housing application",
+              "body": "Public works, urban planning, and housing handle roads, plans, and state housing lists. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the bilhete de identidade to the form",
+              "body": "The name and number on the bilhete de identidade must match the State housing application form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the State housing application receipt before you leave Luanda. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-territory-administration-and-state-reform",
+      "name": "Ministry of Territory Administration and State Reform",
+      "description": "Territory administration supervises governors and the 2024 provincial map, including the new provinces.",
+      "icon": "Building2",
+      "accent": "#0F172A",
+      "services": [
+        {
+          "name": "Municipality certificate",
+          "description": "Municipality certificate is filed with Ministry of Territory Administration and State Reform. Territory administration supervises governors and the 2024 provincial map, including the new provinces."
+        },
+        {
+          "name": "Civil registry extract",
+          "description": "Civil registry extract is filed with Ministry of Territory Administration and State Reform. Territory administration supervises governors and the 2024 provincial map, including the new provinces."
+        },
+        {
+          "name": "Provincial boundary note",
+          "description": "Provincial boundary note is filed with Ministry of Territory Administration and State Reform. Territory administration supervises governors and the 2024 provincial map, including the new provinces."
+        }
+      ],
+      "commonIssues": [
+        "The bilhete de identidade spelling does not match the Municipality certificate file, so Ministry of Territory Administration and State Reform sends the applicant back.",
+        "Civil registry extract slots in Luanda fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Provincial boundary note was issued without the stamp Ministry of Territory Administration and State Reform requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original bilhete de identidade. Ministry of Territory Administration and State Reform will not open a Municipality certificate file from a phone photo alone.",
+        "Keep the stamped receipt for Civil registry extract with the bilhete de identidade until Ministry of Territory Administration and State Reform marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Municipality certificate",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Municipality certificate",
+              "body": "Territory administration supervises governors and the 2024 provincial map, including the new provinces. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the bilhete de identidade to the form",
+              "body": "The name and number on the bilhete de identidade must match the Municipality certificate form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Municipality certificate receipt before you leave Luanda. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-public-administration-labour-and-social-security",
+      "name": "Ministry of Public Administration, Labour and Social Security",
+      "description": "This minister combines the civil service, labour inspection, and social security contributions.",
+      "icon": "Users",
+      "accent": "#0F766E",
+      "services": [
+        {
+          "name": "Social security registration",
+          "description": "Social security registration is filed with Ministry of Public Administration, Labour and Social Security. This minister combines the civil service, labour inspection, and social security contributions."
+        },
+        {
+          "name": "Labour complaint",
+          "description": "Labour complaint is filed with Ministry of Public Administration, Labour and Social Security. This minister combines the civil service, labour inspection, and social security contributions."
+        },
+        {
+          "name": "Civil service record",
+          "description": "Civil service record is filed with Ministry of Public Administration, Labour and Social Security. This minister combines the civil service, labour inspection, and social security contributions."
+        }
+      ],
+      "commonIssues": [
+        "The bilhete de identidade spelling does not match the Social security registration file, so Ministry of Public Administration, Labour and Social Security sends the applicant back.",
+        "Labour complaint slots in Luanda fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Civil service record was issued without the stamp Ministry of Public Administration, Labour and Social Security requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original bilhete de identidade. Ministry of Public Administration, Labour and Social Security will not open a Social security registration file from a phone photo alone.",
+        "Keep the stamped receipt for Labour complaint with the bilhete de identidade until Ministry of Public Administration, Labour and Social Security marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Social security registration",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Social security registration",
+              "body": "This minister combines the civil service, labour inspection, and social security contributions. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the bilhete de identidade to the form",
+              "body": "The name and number on the bilhete de identidade must match the Social security registration form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Social security registration receipt before you leave Luanda. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-social-action-family-and-gender-promotion",
+      "name": "Ministry of Social Action, Family and Gender Promotion",
+      "description": "Social action files family grants and protection cases. It is a named Angolan portfolio, not a generic welfare label.",
+      "icon": "HandHeart",
+      "accent": "#9D174D",
+      "services": [
+        {
+          "name": "Family grant file",
+          "description": "Family grant file is filed with Ministry of Social Action, Family and Gender Promotion. Social action files family grants and protection cases. It is a named Angolan portfolio, not a generic welfare label."
+        },
+        {
+          "name": "Protection referral",
+          "description": "Protection referral is filed with Ministry of Social Action, Family and Gender Promotion. Social action files family grants and protection cases. It is a named Angolan portfolio, not a generic welfare label."
+        },
+        {
+          "name": "Birth-linked benefit",
+          "description": "Birth-linked benefit is filed with Ministry of Social Action, Family and Gender Promotion. Social action files family grants and protection cases. It is a named Angolan portfolio, not a generic welfare label."
+        }
+      ],
+      "commonIssues": [
+        "The bilhete de identidade spelling does not match the Family grant file file, so Ministry of Social Action, Family and Gender Promotion sends the applicant back.",
+        "Protection referral slots in Luanda fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Birth-linked benefit was issued without the stamp Ministry of Social Action, Family and Gender Promotion requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original bilhete de identidade. Ministry of Social Action, Family and Gender Promotion will not open a Family grant file file from a phone photo alone.",
+        "Keep the stamped receipt for Protection referral with the bilhete de identidade until Ministry of Social Action, Family and Gender Promotion marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Family grant file",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Family grant file",
+              "body": "Social action files family grants and protection cases. It is a named Angolan portfolio, not a generic welfare label. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the bilhete de identidade to the form",
+              "body": "The name and number on the bilhete de identidade must match the Family grant file form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Family grant file receipt before you leave Luanda. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-higher-education-science-technology-and-innovation",
+      "name": "Ministry of Higher Education, Science, Technology and Innovation",
+      "description": "Higher education is separate from the school ministry and licenses universities and research.",
+      "icon": "University",
+      "accent": "#1E3A8A",
+      "services": [
+        {
+          "name": "University registration",
+          "description": "University registration is filed with Ministry of Higher Education, Science, Technology and Innovation. Higher education is separate from the school ministry and licenses universities and research."
+        },
+        {
+          "name": "Diploma recognition",
+          "description": "Diploma recognition is filed with Ministry of Higher Education, Science, Technology and Innovation. Higher education is separate from the school ministry and licenses universities and research."
+        },
+        {
+          "name": "Research authorisation",
+          "description": "Research authorisation is filed with Ministry of Higher Education, Science, Technology and Innovation. Higher education is separate from the school ministry and licenses universities and research."
+        }
+      ],
+      "commonIssues": [
+        "The bilhete de identidade spelling does not match the University registration file, so Ministry of Higher Education, Science, Technology and Innovation sends the applicant back.",
+        "Diploma recognition slots in Luanda fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Research authorisation was issued without the stamp Ministry of Higher Education, Science, Technology and Innovation requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original bilhete de identidade. Ministry of Higher Education, Science, Technology and Innovation will not open a University registration file from a phone photo alone.",
+        "Keep the stamped receipt for Diploma recognition with the bilhete de identidade until Ministry of Higher Education, Science, Technology and Innovation marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File University registration",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for University registration",
+              "body": "Higher education is separate from the school ministry and licenses universities and research. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the bilhete de identidade to the form",
+              "body": "The name and number on the bilhete de identidade must match the University registration form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the University registration receipt before you leave Luanda. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-transport",
+      "name": "Ministry of Transport",
+      "description": "The Ministry of Transport in Luanda licenses road carriers, vehicle papers, and port passes. It is a separate cabinet post from public works and from the fisheries ministry.",
+      "icon": "Bus",
+      "accent": "#1D4ED8",
+      "services": [
+        {
+          "name": "Driving licence file",
+          "description": "Driving licence file is filed with Ministry of Transport. The Ministry of Transport in Luanda licenses road carriers, vehicle papers, and port passes. It is a separate cabinet post from public works and from the fisheries ministry."
+        },
+        {
+          "name": "Vehicle registration",
+          "description": "Vehicle registration is filed with Ministry of Transport. The Ministry of Transport in Luanda licenses road carriers, vehicle papers, and port passes. It is a separate cabinet post from public works and from the fisheries ministry."
+        },
+        {
+          "name": "Port pass",
+          "description": "Port pass is filed with Ministry of Transport. The Ministry of Transport in Luanda licenses road carriers, vehicle papers, and port passes. It is a separate cabinet post from public works and from the fisheries ministry."
+        }
+      ],
+      "commonIssues": [
+        "The bilhete de identidade spelling does not match the Driving licence file file, so Ministry of Transport sends the applicant back.",
+        "Vehicle registration slots in Luanda fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Port pass was issued without the stamp Ministry of Transport requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original bilhete de identidade. Ministry of Transport will not open a Driving licence file file from a phone photo alone.",
+        "Keep the stamped receipt for Vehicle registration with the bilhete de identidade until Ministry of Transport marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Driving licence file",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Driving licence file",
+              "body": "The Ministry of Transport in Luanda licenses road carriers, vehicle papers, and port passes. It is a separate cabinet post from public works and from the fisheries ministry. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the bilhete de identidade to the form",
+              "body": "The name and number on the bilhete de identidade must match the Driving licence file form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Driving licence file receipt before you leave Luanda. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-telecommunications-and-information-technologies",
+      "name": "Ministry of Telecommunications and Information Technologies",
+      "description": "Telecommunications and information technologies license operators and check that a SIM card matches the bilhete de identidade, a rule enforced from Luanda.",
+      "icon": "Radio",
+      "accent": "#0369A1",
+      "services": [
+        {
+          "name": "SIM registration",
+          "description": "SIM registration is filed with Ministry of Telecommunications and Information Technologies. Telecommunications and information technologies license operators and check that a SIM card matches the bilhete de identidade, a rule enforced from Luanda."
+        },
+        {
+          "name": "Operator licence query",
+          "description": "Operator licence query is filed with Ministry of Telecommunications and Information Technologies. Telecommunications and information technologies license operators and check that a SIM card matches the bilhete de identidade, a rule enforced from Luanda."
+        },
+        {
+          "name": "Postal complaint",
+          "description": "Postal complaint is filed with Ministry of Telecommunications and Information Technologies. Telecommunications and information technologies license operators and check that a SIM card matches the bilhete de identidade, a rule enforced from Luanda."
+        }
+      ],
+      "commonIssues": [
+        "The bilhete de identidade spelling does not match the SIM registration file, so Ministry of Telecommunications and Information Technologies sends the applicant back.",
+        "Operator licence query slots in Luanda fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Postal complaint was issued without the stamp Ministry of Telecommunications and Information Technologies requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original bilhete de identidade. Ministry of Telecommunications and Information Technologies will not open a SIM registration file from a phone photo alone.",
+        "Keep the stamped receipt for Operator licence query with the bilhete de identidade until Ministry of Telecommunications and Information Technologies marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File SIM registration",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for SIM registration",
+              "body": "Telecommunications and information technologies license operators and check that a SIM card matches the bilhete de identidade, a rule enforced from Luanda. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the bilhete de identidade to the form",
+              "body": "The name and number on the bilhete de identidade must match the SIM registration form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the SIM registration receipt before you leave Luanda. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-industry",
+      "name": "Ministry of Industry",
+      "description": "The industry ministry licenses factories and industrial-zone plots. Petroleum plants stay with the mineral resources and petroleum minister, not this desk.",
+      "icon": "Factory",
+      "accent": "#9A3412",
+      "services": [
+        {
+          "name": "Factory licence",
+          "description": "Factory licence is filed with Ministry of Industry. The industry ministry licenses factories and industrial-zone plots. Petroleum plants stay with the mineral resources and petroleum minister, not this desk."
+        },
+        {
+          "name": "Industrial zone plot",
+          "description": "Industrial zone plot is filed with Ministry of Industry. The industry ministry licenses factories and industrial-zone plots. Petroleum plants stay with the mineral resources and petroleum minister, not this desk."
+        },
+        {
+          "name": "Import recommendation for machinery",
+          "description": "Import recommendation for machinery is filed with Ministry of Industry. The industry ministry licenses factories and industrial-zone plots. Petroleum plants stay with the mineral resources and petroleum minister, not this desk."
+        }
+      ],
+      "commonIssues": [
+        "The bilhete de identidade spelling does not match the Factory licence file, so Ministry of Industry sends the applicant back.",
+        "Industrial zone plot slots in Luanda fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Import recommendation for machinery was issued without the stamp Ministry of Industry requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original bilhete de identidade. Ministry of Industry will not open a Factory licence file from a phone photo alone.",
+        "Keep the stamped receipt for Industrial zone plot with the bilhete de identidade until Ministry of Industry marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Factory licence",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Factory licence",
+              "body": "The industry ministry licenses factories and industrial-zone plots. Petroleum plants stay with the mineral resources and petroleum minister, not this desk. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the bilhete de identidade to the form",
+              "body": "The name and number on the bilhete de identidade must match the Factory licence form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Factory licence receipt before you leave Luanda. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-trade",
+      "name": "Ministry of Trade",
+      "description": "The trade ministry in Luanda issues importer cards, commercial licences, and market permits. It is separate from economy and planning.",
+      "icon": "Briefcase",
+      "accent": "#B45309",
+      "services": [
+        {
+          "name": "Importer card",
+          "description": "Importer card is filed with Ministry of Trade. The trade ministry in Luanda issues importer cards, commercial licences, and market permits. It is separate from economy and planning."
+        },
+        {
+          "name": "Commercial licence",
+          "description": "Commercial licence is filed with Ministry of Trade. The trade ministry in Luanda issues importer cards, commercial licences, and market permits. It is separate from economy and planning."
+        },
+        {
+          "name": "Market stall permit",
+          "description": "Market stall permit is filed with Ministry of Trade. The trade ministry in Luanda issues importer cards, commercial licences, and market permits. It is separate from economy and planning."
+        }
+      ],
+      "commonIssues": [
+        "The bilhete de identidade spelling does not match the Importer card file, so Ministry of Trade sends the applicant back.",
+        "Commercial licence slots in Luanda fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Market stall permit was issued without the stamp Ministry of Trade requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original bilhete de identidade. Ministry of Trade will not open a Importer card file from a phone photo alone.",
+        "Keep the stamped receipt for Commercial licence with the bilhete de identidade until Ministry of Trade marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Importer card",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Importer card",
+              "body": "The trade ministry in Luanda issues importer cards, commercial licences, and market permits. It is separate from economy and planning. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the bilhete de identidade to the form",
+              "body": "The name and number on the bilhete de identidade must match the Importer card form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Importer card receipt before you leave Luanda. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-economy-and-planning",
+      "name": "Ministry of Economy and Planning",
+      "description": "Economy and planning reviews public investment projects against the national plan. It does not collect tax; that is the finance ministry and the AGT.",
+      "icon": "Landmark",
+      "accent": "#1E40AF",
+      "services": [
+        {
+          "name": "Project endorsement",
+          "description": "Project endorsement is filed with Ministry of Economy and Planning. Economy and planning reviews public investment projects against the national plan. It does not collect tax; that is the finance ministry and the AGT."
+        },
+        {
+          "name": "Plan extract",
+          "description": "Plan extract is filed with Ministry of Economy and Planning. Economy and planning reviews public investment projects against the national plan. It does not collect tax; that is the finance ministry and the AGT."
+        },
+        {
+          "name": "Public investment query",
+          "description": "Public investment query is filed with Ministry of Economy and Planning. Economy and planning reviews public investment projects against the national plan. It does not collect tax; that is the finance ministry and the AGT."
+        }
+      ],
+      "commonIssues": [
+        "The bilhete de identidade spelling does not match the Project endorsement file, so Ministry of Economy and Planning sends the applicant back.",
+        "Plan extract slots in Luanda fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Public investment query was issued without the stamp Ministry of Economy and Planning requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original bilhete de identidade. Ministry of Economy and Planning will not open a Project endorsement file from a phone photo alone.",
+        "Keep the stamped receipt for Plan extract with the bilhete de identidade until Ministry of Economy and Planning marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Project endorsement",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Project endorsement",
+              "body": "Economy and planning reviews public investment projects against the national plan. It does not collect tax; that is the finance ministry and the AGT. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the bilhete de identidade to the form",
+              "body": "The name and number on the bilhete de identidade must match the Project endorsement form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Project endorsement receipt before you leave Luanda. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-environment",
+      "name": "Ministry of Environment",
+      "description": "The environment ministry issues licences for mines, oil operations, and city waste. Those files are not opened at the petroleum ministry itself.",
+      "icon": "Trees",
+      "accent": "#166534",
+      "services": [
+        {
+          "name": "Environmental licence",
+          "description": "Environmental licence is filed with Ministry of Environment. The environment ministry issues licences for mines, oil operations, and city waste. Those files are not opened at the petroleum ministry itself."
+        },
+        {
+          "name": "Protected area permit",
+          "description": "Protected area permit is filed with Ministry of Environment. The environment ministry issues licences for mines, oil operations, and city waste. Those files are not opened at the petroleum ministry itself."
+        },
+        {
+          "name": "Waste operator file",
+          "description": "Waste operator file is filed with Ministry of Environment. The environment ministry issues licences for mines, oil operations, and city waste. Those files are not opened at the petroleum ministry itself."
+        }
+      ],
+      "commonIssues": [
+        "The bilhete de identidade spelling does not match the Environmental licence file, so Ministry of Environment sends the applicant back.",
+        "Protected area permit slots in Luanda fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Waste operator file was issued without the stamp Ministry of Environment requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original bilhete de identidade. Ministry of Environment will not open a Environmental licence file from a phone photo alone.",
+        "Keep the stamped receipt for Protected area permit with the bilhete de identidade until Ministry of Environment marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Environmental licence",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Environmental licence",
+              "body": "The environment ministry issues licences for mines, oil operations, and city waste. Those files are not opened at the petroleum ministry itself. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the bilhete de identidade to the form",
+              "body": "The name and number on the bilhete de identidade must match the Environmental licence form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Environmental licence receipt before you leave Luanda. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-hotels-and-tourism",
+      "name": "Ministry of Hotels and Tourism",
+      "description": "Hotels and tourism classify hotels and license tour operators, including the coast from Moçâmedes to Cabinda and the Luanda waterfront.",
+      "icon": "Plane",
+      "accent": "#7C2D12",
+      "services": [
+        {
+          "name": "Hotel classification",
+          "description": "Hotel classification is filed with Ministry of Hotels and Tourism. Hotels and tourism classify hotels and license tour operators, including the coast from Moçâmedes to Cabinda and the Luanda waterfront."
+        },
+        {
+          "name": "Tour operator licence",
+          "description": "Tour operator licence is filed with Ministry of Hotels and Tourism. Hotels and tourism classify hotels and license tour operators, including the coast from Moçâmedes to Cabinda and the Luanda waterfront."
+        },
+        {
+          "name": "Tourism statistics return",
+          "description": "Tourism statistics return is filed with Ministry of Hotels and Tourism. Hotels and tourism classify hotels and license tour operators, including the coast from Moçâmedes to Cabinda and the Luanda waterfront."
+        }
+      ],
+      "commonIssues": [
+        "The bilhete de identidade spelling does not match the Hotel classification file, so Ministry of Hotels and Tourism sends the applicant back.",
+        "Tour operator licence slots in Luanda fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Tourism statistics return was issued without the stamp Ministry of Hotels and Tourism requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original bilhete de identidade. Ministry of Hotels and Tourism will not open a Hotel classification file from a phone photo alone.",
+        "Keep the stamped receipt for Tour operator licence with the bilhete de identidade until Ministry of Hotels and Tourism marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Hotel classification",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Hotel classification",
+              "body": "Hotels and tourism classify hotels and license tour operators, including the coast from Moçâmedes to Cabinda and the Luanda waterfront. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the bilhete de identidade to the form",
+              "body": "The name and number on the bilhete de identidade must match the Hotel classification form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Hotel classification receipt before you leave Luanda. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-national-defence",
+      "name": "Ministry of National Defence",
+      "description": "National defence handles military service papers. João Ernesto dos Santos is the minister named on the Cabinet of Angola list.",
+      "icon": "Shield",
+      "accent": "#44403C",
+      "services": [
+        {
+          "name": "Military service certificate",
+          "description": "Military service certificate is filed with Ministry of National Defence. National defence handles military service papers. João Ernesto dos Santos is the minister named on the Cabinet of Angola list."
+        },
+        {
+          "name": "Defence clearance",
+          "description": "Defence clearance is filed with Ministry of National Defence. National defence handles military service papers. João Ernesto dos Santos is the minister named on the Cabinet of Angola list."
+        },
+        {
+          "name": "Veteran note",
+          "description": "Veteran note is filed with Ministry of National Defence. National defence handles military service papers. João Ernesto dos Santos is the minister named on the Cabinet of Angola list."
+        }
+      ],
+      "commonIssues": [
+        "The bilhete de identidade spelling does not match the Military service certificate file, so Ministry of National Defence sends the applicant back.",
+        "Defence clearance slots in Luanda fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Veteran note was issued without the stamp Ministry of National Defence requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original bilhete de identidade. Ministry of National Defence will not open a Military service certificate file from a phone photo alone.",
+        "Keep the stamped receipt for Defence clearance with the bilhete de identidade until Ministry of National Defence marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Military service certificate",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Military service certificate",
+              "body": "National defence handles military service papers. João Ernesto dos Santos is the minister named on the Cabinet of Angola list. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the bilhete de identidade to the form",
+              "body": "The name and number on the bilhete de identidade must match the Military service certificate form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Military service certificate receipt before you leave Luanda. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-youth-and-sports",
+      "name": "Ministry of Youth and Sports",
+      "description": "Youth and sports recognize federations and enrol young people in state programmes. It is its own minister, not a unit inside education.",
+      "icon": "Users",
+      "accent": "#166534",
+      "services": [
+        {
+          "name": "Federation recognition",
+          "description": "Federation recognition is filed with Ministry of Youth and Sports. Youth and sports recognize federations and enrol young people in state programmes. It is its own minister, not a unit inside education."
+        },
+        {
+          "name": "Youth programme enrolment",
+          "description": "Youth programme enrolment is filed with Ministry of Youth and Sports. Youth and sports recognize federations and enrol young people in state programmes. It is its own minister, not a unit inside education."
+        },
+        {
+          "name": "Sports event permit",
+          "description": "Sports event permit is filed with Ministry of Youth and Sports. Youth and sports recognize federations and enrol young people in state programmes. It is its own minister, not a unit inside education."
+        }
+      ],
+      "commonIssues": [
+        "The bilhete de identidade spelling does not match the Federation recognition file, so Ministry of Youth and Sports sends the applicant back.",
+        "Youth programme enrolment slots in Luanda fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Sports event permit was issued without the stamp Ministry of Youth and Sports requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original bilhete de identidade. Ministry of Youth and Sports will not open a Federation recognition file from a phone photo alone.",
+        "Keep the stamped receipt for Youth programme enrolment with the bilhete de identidade until Ministry of Youth and Sports marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Federation recognition",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Federation recognition",
+              "body": "Youth and sports recognize federations and enrol young people in state programmes. It is its own minister, not a unit inside education. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the bilhete de identidade to the form",
+              "body": "The name and number on the bilhete de identidade must match the Federation recognition form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Federation recognition receipt before you leave Luanda. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
